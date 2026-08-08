@@ -1,5 +1,5 @@
 mylist = ["apple", "cherry", "lemon"]
-mydict = {"drink" : "coffee", "alcoholic" : "wine"}
+mydict = {"drink": "coffee", "alcoholic": "wine"}
 
 for item in mylist:
     print(f"My favorite fruit is: {item}")
