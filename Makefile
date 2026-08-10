@@ -6,7 +6,7 @@ lint:
 	pylint --disable=R,C *.py
 
 test:
-	python -m pytest -vv test_hellop.py
+	python -m pytest -vv test_*.py
 
 format:
 	black *.py
