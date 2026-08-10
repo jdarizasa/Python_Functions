@@ -1,9 +1,17 @@
 import wikipedia
+import click
+from my_lib.bot import scrape
 
 wikipedia.set_user_agent("MiBotPython/1.0 (jdarizasa@unal.edu.co)")
 
-def scrape(name = "Microsoft", length=1):
-    result = wikipedia.summary(name, sentences= length)
-    return result
+@click.command()
+@click.option('--name', 
+                help = 'Web page to scrape')
+@click.option('--length', 
+                help = 'Sentences to scrape')
+def cli(name, length):
+    result = scrape(name, length= length)
+    click.echo(click.style(f"{result}", fg="blue"))
 
-print(scrape("Facebook"))
+if __name__ == '__main__':
+    cli()
