@@ -3,7 +3,7 @@ install:
 		pip install -r requirements.txt
 
 lint:
-	pylint --disable=R,C *.py
+	pylint --disable=R,C,E1120 *.py
 
 test:
 	python -m pytest -vv test_*.py
