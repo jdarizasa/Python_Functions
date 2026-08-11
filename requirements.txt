@@ -4,3 +4,6 @@ black
 wikipedia
 ipython
 click
+fastapi
+pydantic
+uvicorn[standard]
