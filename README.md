@@ -13,3 +13,9 @@ curl -X 'POST' \
   "name": "Microsoft"
 }'
 '''
+
+## To build container
+'docker build .'
+
+## To run container
+'docker run -p '
